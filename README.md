@@ -1,26 +1,23 @@
-
 # GitHub Learning
 
-Hello! Welcome to my GitHub repository.
+This repository contains my beginner-level Java programs created while learning Git and GitHub.
 
-## About Me
-I am a BCA student learning programming and software development.
+## Programs Included
+- HelloGitHub – My first Java program.
+- StudentInfo – A Java program to display student information.
 
-## My Learning Goals
-- Learn Git and GitHub.
-- Improve Java programming skills.
-- Learn web development.
-- Build full-stack projects.
-- Work on real-world projects.
-
-## Technologies I Want to Learn
+## Technologies Used
 - Java
-- HTML
-- CSS
-- JavaScript
-- SQL
-- Git and GitHub
+- Git
+- GitHub
+- Visual Studio Code
 
-## Purpose
-This repository is created to practice GitHub and understand version control.
+## What I Learned
+- Creating a GitHub repository.
+- Initializing Git.
+- Adding and committing files.
+- Pushing code to GitHub.
+- Using `.gitignore` to ignore compiled Java files.
 
+## Author
+BCA Student | Learning Java and GitHub
